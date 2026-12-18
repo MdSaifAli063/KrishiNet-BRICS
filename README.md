@@ -1,4 +1,3 @@
 # KrishiNet-BRICS
 
-## Python
 
